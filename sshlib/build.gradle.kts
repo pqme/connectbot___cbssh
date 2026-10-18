@@ -52,6 +52,8 @@ dependencies {
     testImplementation(libs.kotlinx.coroutines.test)
     testImplementation(libs.equalsverifier)
     testImplementation(libs.mockk)
+    testImplementation(libs.conscrypt.test)
+    testImplementation(libs.bouncycastle.test)
 
     // Integration test dependencies
     testImplementation(libs.junit.jupiter.api)
